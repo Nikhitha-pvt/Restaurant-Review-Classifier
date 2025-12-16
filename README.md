@@ -72,18 +72,6 @@ After step 6, open your browser at `http://127.0.0.1:8000` to see the UI.
 
 - `app/main.py` loads `model.pkl` and `vectorizer.pkl` from the project root. If these files are missing the app will raise an exception at start.
 
-**Optional: Remove Git metadata** 🧹
-If you want to remove the `.git` history from this folder (this will remove all git metadata):
-
-```bat
-rmdir /s /q ".git"
-```
-
-Or to only remove the remote but keep local git history:
-
-```bat
-git -C "c:\Users\Nikhi\OneDrive\Desktop\sem5\GEN AI\GEN AI PROJECT\restaurant-review-classifier" remote remove origin
-```
 
 **How to contribute / experiment** 🔬:
 
@@ -95,9 +83,5 @@ git -C "c:\Users\Nikhi\OneDrive\Desktop\sem5\GEN AI\GEN AI PROJECT\restaurant-re
 - Dataset: original dataset used is included as `Restaurant_Reviews.tsv` (public dataset used in many NLP tutorials).
 - I made this as a student project — simple, educational, and a starting point for bigger experiments.
 
-If you want, I can also:
-
-- Add pinned versions to `requirements.txt`.
-- Run the setup commands here and start the server (if you want me to try).
 
 Happy coding! 😄
